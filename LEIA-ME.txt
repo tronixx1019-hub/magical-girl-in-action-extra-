@@ -1,0 +1,17 @@
+MAGICAL GIRL IN ACTION — SITE BILÍNGUE
+
+Como abrir:
+1. Extraia o arquivo ZIP.
+2. Abra index.html para português ou index-en.html para inglês.
+3. Use PT / EN no topo para alternar entre idiomas.
+
+O site funciona localmente e inclui as imagens fornecidas no ZIP original.
+Para publicar e obter um link para colocar no OOC, envie a pasta inteira para um serviço de hospedagem de sites estáticos.
+
+Ícone da aba:
+Foi adicionado um favicon em formato de estrela rosa e dourada.
+
+Observações:
+- As fichas e textos foram montados com base no documento Corona City fornecido.
+- As imagens de personagens foram associadas pelos nomes dos arquivos.
+- A seção "Verdades ocultas" / "Hidden Truths" começa fechada para evitar spoilers.
